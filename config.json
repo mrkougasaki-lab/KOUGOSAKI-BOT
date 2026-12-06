@@ -1,0 +1,20 @@
+{
+  "users": {
+    "243816629353": {
+      "sudoList": [
+        "243816629353@s.whatsapp.net",
+        "243816629353@s.whatsapp.net"
+      ],
+      "tagAudioPath": "database/Kougosaki.mp3",
+      "antilink": true,
+      "response": true,
+      "autoreact": false,
+      "prefix": ".",
+      "reaction": "🎶",
+      "welcome": true,
+      "record": true,
+      "type": true,
+      "publicMode": false
+    }
+  }
+}
